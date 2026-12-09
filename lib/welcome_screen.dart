@@ -15,7 +15,6 @@ class WelcomeScreen extends StatelessWidget {
           final topHeight = isSmallScreen
               ? constraints.maxHeight * 0.44
               : constraints.maxHeight * 0.50;
-
           return Column(
             children: [
               SizedBox(
