@@ -75,7 +75,6 @@ class _HomeScreenState extends State<HomeScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // Greeting Header
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
@@ -102,11 +101,10 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                 ],
               ),
-              // Profile Avatar Button
               GestureDetector(
                 onTap: () {
                   setState(() {
-                    _currentIndex = 3; // Switch to Profile Tab
+                    _currentIndex = 3;
                   });
                 },
                 child: Container(
@@ -126,8 +124,6 @@ class _HomeScreenState extends State<HomeScreen> {
             ],
           ),
           const SizedBox(height: 24),
-
-          // Search Bar
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
             decoration: BoxDecoration(
@@ -150,8 +146,6 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
           const SizedBox(height: 28),
-
-          // Categories Row (Consultation, Medicines, Lab Tests, More)
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceAround,
             children: [
@@ -182,8 +176,6 @@ class _HomeScreenState extends State<HomeScreen> {
             ],
           ),
           const SizedBox(height: 32),
-
-          // Upcoming Appointment Section
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
@@ -209,8 +201,6 @@ class _HomeScreenState extends State<HomeScreen> {
             ],
           ),
           const SizedBox(height: 10),
-
-          // Doctor Appointment Card
           Container(
             padding: const EdgeInsets.all(18),
             decoration: BoxDecoration(
@@ -227,7 +217,6 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
             child: Row(
               children: [
-                // Doctor Avatar
                 Container(
                   width: 54,
                   height: 54,
@@ -242,8 +231,6 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                 ),
                 const SizedBox(width: 16),
-
-                // Doctor Info
                 const Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -295,8 +282,6 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
           const SizedBox(height: 28),
-
-          // Banner Card ("Your Health Matters")
           Container(
             padding: const EdgeInsets.all(20),
             decoration: BoxDecoration(
@@ -404,9 +389,6 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 
-  // ---------------------------------------------------------------------------
-  // TAB 1: APPOINTMENTS TAB
-  // ---------------------------------------------------------------------------
   Widget _buildAppointmentsTab() {
     return const Padding(
       padding: EdgeInsets.all(24.0),
@@ -435,9 +417,6 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 
-  // ---------------------------------------------------------------------------
-  // TAB 2: RECORDS TAB
-  // ---------------------------------------------------------------------------
   Widget _buildRecordsTab() {
     return const Padding(
       padding: EdgeInsets.all(24.0),
@@ -466,18 +445,13 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 
-  // ---------------------------------------------------------------------------
-  // TAB 3: PROFILE TAB (Image 2)
-  // ---------------------------------------------------------------------------
   Widget _buildProfileTab(BuildContext context) {
     return SingleChildScrollView(
       padding: const EdgeInsets.symmetric(horizontal: 20.0, vertical: 20.0),
       child: Column(
         children: [
-          // Profile Header (Avatar, Name, Email, Edit Icon)
           Row(
             children: [
-              // Initials Avatar "AA"
               Container(
                 width: 72,
                 height: 72,
@@ -496,8 +470,6 @@ class _HomeScreenState extends State<HomeScreen> {
                 ),
               ),
               const SizedBox(width: 16),
-
-              // Name & Contacts
               const Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -529,8 +501,6 @@ class _HomeScreenState extends State<HomeScreen> {
                   ],
                 ),
               ),
-
-              // Edit Button
               Container(
                 width: 40,
                 height: 40,
@@ -547,8 +517,6 @@ class _HomeScreenState extends State<HomeScreen> {
             ],
           ),
           const SizedBox(height: 24),
-
-          // Stats Container (12 Appointments, 8 Prescriptions, 5 Lab Tests)
           Container(
             padding: const EdgeInsets.symmetric(vertical: 18),
             decoration: BoxDecoration(
@@ -568,8 +536,6 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
           const SizedBox(height: 24),
-
-          // Profile Menu Options List
           Container(
             decoration: BoxDecoration(
               color: Colors.white,

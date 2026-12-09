@@ -35,7 +35,6 @@ class _PhoneLoginScreenState extends State<PhoneLoginScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              // CareCode Logo Container
               Container(
                 width: 72,
                 height: 72,
@@ -55,8 +54,6 @@ class _PhoneLoginScreenState extends State<PhoneLoginScreen> {
                 ),
               ),
               const SizedBox(height: 28),
-
-              // Title & Subtitle
               const Text(
                 'Welcome to\nCareCode',
                 style: TextStyle(
@@ -76,8 +73,6 @@ class _PhoneLoginScreenState extends State<PhoneLoginScreen> {
                 ),
               ),
               const SizedBox(height: 28),
-
-              // Label Phone number
               const Text(
                 'Phone number',
                 style: TextStyle(
@@ -87,8 +82,6 @@ class _PhoneLoginScreenState extends State<PhoneLoginScreen> {
                 ),
               ),
               const SizedBox(height: 8),
-
-              // Country Code + Phone Number Input
               Row(
                 children: [
                   Container(
@@ -138,8 +131,6 @@ class _PhoneLoginScreenState extends State<PhoneLoginScreen> {
                 ],
               ),
               const SizedBox(height: 24),
-
-              // Continue Button
               SizedBox(
                 width: double.infinity,
                 height: 54,
@@ -172,8 +163,6 @@ class _PhoneLoginScreenState extends State<PhoneLoginScreen> {
                 ),
               ),
               const SizedBox(height: 24),
-
-              // Divider "or"
               const Row(
                 children: [
                   Expanded(child: Divider(color: Color(0xFFE2E8F0))),
@@ -188,8 +177,6 @@ class _PhoneLoginScreenState extends State<PhoneLoginScreen> {
                 ],
               ),
               const SizedBox(height: 24),
-
-              // Continue with Google Button
               SizedBox(
                 width: double.infinity,
                 height: 52,
@@ -219,8 +206,6 @@ class _PhoneLoginScreenState extends State<PhoneLoginScreen> {
                 ),
               ),
               const Spacer(),
-
-              // Footer: By continuing you agree to our Terms and Privacy Policy
               Center(
                 child: RichText(
                   textAlign: TextAlign.center,

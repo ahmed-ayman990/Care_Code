@@ -44,7 +44,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              // CareCode Heart Logo
               Center(
                 child: Container(
                   width: 72,
@@ -66,8 +65,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                 ),
               ),
               const SizedBox(height: 24),
-
-              // Title & Subtitle
               const Text(
                 'Create your account',
                 style: TextStyle(
@@ -86,8 +83,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                 ),
               ),
               const SizedBox(height: 24),
-
-              // Full name
               TextField(
                 controller: _nameController,
                 decoration: InputDecoration(
@@ -109,8 +104,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                 ),
               ),
               const SizedBox(height: 14),
-
-              // Email address
               TextField(
                 controller: _emailController,
                 keyboardType: TextInputType.emailAddress,
@@ -133,8 +126,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                 ),
               ),
               const SizedBox(height: 14),
-
-              // Password
               TextField(
                 controller: _passwordController,
                 obscureText: _obscurePassword,
@@ -170,8 +161,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                 ),
               ),
               const SizedBox(height: 14),
-
-              // Confirm password
               TextField(
                 controller: _confirmPasswordController,
                 obscureText: _obscureConfirmPassword,
@@ -207,8 +196,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                 ),
               ),
               const SizedBox(height: 8),
-
-              // Helper text
               const Text(
                 'At least 8 characters, with a number.',
                 style: TextStyle(
@@ -217,8 +204,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                 ),
               ),
               const SizedBox(height: 24),
-
-              // Sign up Button
               SizedBox(
                 width: double.infinity,
                 height: 54,
@@ -249,8 +234,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                 ),
               ),
               const SizedBox(height: 18),
-
-              // Already have an account? Log in
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
@@ -279,8 +262,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                 ],
               ),
               const SizedBox(height: 36),
-
-              // Footer: Terms of Service · Privacy Policy
               Center(
                 child: Text(
                   'Terms of Service · Privacy Policy',

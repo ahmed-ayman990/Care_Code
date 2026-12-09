@@ -40,7 +40,6 @@ class _LoginScreenState extends State<LoginScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              // CareCode Heart Logo
               Center(
                 child: Container(
                   width: 72,
@@ -62,8 +61,6 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
               ),
               const SizedBox(height: 28),
-
-              // Title & Subtitle
               const Text(
                 'Welcome back',
                 style: TextStyle(
@@ -82,8 +79,6 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
               ),
               const SizedBox(height: 32),
-
-              // Input Fields
               TextField(
                 controller: _emailController,
                 decoration: InputDecoration(
@@ -105,8 +100,6 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
               ),
               const SizedBox(height: 16),
-
-              // Password
               TextField(
                 controller: _passwordController,
                 obscureText: _obscurePassword,
@@ -141,8 +134,6 @@ class _LoginScreenState extends State<LoginScreen> {
                   ),
                 ),
               ),
-
-              // Forgot password link
               Align(
                 alignment: Alignment.centerRight,
                 child: TextButton(
@@ -165,8 +156,6 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
               ),
               const SizedBox(height: 12),
-
-              // Login Button
               SizedBox(
                 width: double.infinity,
                 height: 54,
@@ -197,8 +186,6 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
               ),
               const SizedBox(height: 20),
-
-              // Don't have an account? Sign up
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
@@ -227,8 +214,6 @@ class _LoginScreenState extends State<LoginScreen> {
                 ],
               ),
               const SizedBox(height: 28),
-
-              // Divider "or continue with"
               const Row(
                 children: [
                   Expanded(child: Divider(color: Color(0xFFE2E8F0))),
@@ -243,8 +228,6 @@ class _LoginScreenState extends State<LoginScreen> {
                 ],
               ),
               const SizedBox(height: 24),
-
-              // Social Buttons (Apple & Google)
               Row(
                 children: [
                   Expanded(
@@ -303,8 +286,6 @@ class _LoginScreenState extends State<LoginScreen> {
                 ],
               ),
               const SizedBox(height: 40),
-
-              // Footer: Terms of Service · Privacy Policy
               Center(
                 child: Text(
                   'Terms of Service · Privacy Policy',

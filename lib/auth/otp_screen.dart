@@ -136,8 +136,6 @@ class _OtpScreenState extends State<OtpScreen> {
                       ),
                     ),
                     const SizedBox(height: 32),
-
-                    // 6 OTP Box Inputs
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: List.generate(6, (index) {
@@ -170,8 +168,6 @@ class _OtpScreenState extends State<OtpScreen> {
                       }),
                     ),
                     const SizedBox(height: 24),
-
-                    // Resend Code Timer
                     Center(
                       child: Text.rich(
                         TextSpan(
@@ -193,8 +189,6 @@ class _OtpScreenState extends State<OtpScreen> {
                       ),
                     ),
                     const SizedBox(height: 24),
-
-                    // Verify Button
                     SizedBox(
                       width: double.infinity,
                       height: 54,
@@ -229,8 +223,6 @@ class _OtpScreenState extends State<OtpScreen> {
                 ),
               ),
             ),
-
-            // On-screen Custom Numeric Keypad
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
               color: const Color(0xFFF8FAFC),
